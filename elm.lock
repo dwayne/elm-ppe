@@ -1,6 +1,18 @@
 [
     {
         "author": "dwayne",
+        "package": "elm-integer",
+        "version": "1.0.0",
+        "sha256": "0kv18iz73qi1k94s899p1mk3qwpjrj516zyb3adyrywqa19wz14h"
+    },
+    {
+        "author": "dwayne",
+        "package": "elm-natural",
+        "version": "1.1.1",
+        "sha256": "1q63ca73rx2qx0qnllyj5nlymn5dz5c8jblw7ddrpw6fkah2gw9y"
+    },
+    {
+        "author": "dwayne",
         "package": "elm-tpp-example",
         "version": "1.0.0",
         "sha256": "17scwgcqcmspx456x8179v59xfkmngsn8jpygb8j2zzcvdf0y5zx"

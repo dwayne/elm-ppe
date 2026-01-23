@@ -1,19 +1,9 @@
-This approach doesn't work. Why?
+With these changes I am able to successfully build the example derivation.
 
-I get the following error:
-
-```txt
--- TROUBLE VERIFYING DEPENDENCIES ------------------------------------- elm.json
-
-I could not connect to https://package.elm-lang.org to get the latest list of
-packages, and I was unable to verify your dependencies with the information I
-have cached locally.
-
-Are you able to connect to the internet? These dependencies may work once you
-get access to the registry!
-
-Note: If you changed your dependencies by hand, try to change them back! It is
-much more reliable to add dependencies with elm install.
+```bash
+nix build -L .#example
 ```
 
-I think it's because the `dwayne/elm-integer` package which `dwayne/elm-tpp-example` depends on isn't available in the cache.
+The only problem is that the Elm compiler doesn't recognize the `"dwayne/elm-tpp-example": "1.0.0"` dependency without the help of `elm2nix`.
+
+Maybe I can setup the development environment to make the Elm compiler use an Elm cache of my bidding.
