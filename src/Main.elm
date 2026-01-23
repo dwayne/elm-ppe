@@ -1,9 +1,9 @@
 module Main exposing (main)
 
-import Hello
 import Html as H
+import TPPExample
 
 
 main : H.Html msg
 main =
-    H.text <| Hello.greeting Nothing
+    H.text <| "The answer is: " ++ String.fromInt TPPExample.example1
