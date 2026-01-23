@@ -9,6 +9,8 @@
         devShells.default = pkgs.mkShell {
           packages = [
             elm-solve-deps
+            pkgs.elmPackages.elm
+            pkgs.elmPackages.elm-json
           ];
         };
       }
